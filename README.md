@@ -1,0 +1,1 @@
+This part of the code belongs to the automated evaluation module of multiple-choice questions in the Saba system, which has been used in the paper FarsEval-PKBETS: A new diverse benchmark for evaluating Persian large language models.
